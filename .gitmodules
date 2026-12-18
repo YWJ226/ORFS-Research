@@ -3,10 +3,13 @@
 	url = https://github.com/The-OpenROAD-Project/yosys.git
 [submodule "tools/OpenROAD"]
 	path = tools/OpenROAD
-	url = git@github.com:YWJ226/OpenROAD-Research.git
+	url = https://github.com/YWJ226/OpenROAD-Research.git
 [submodule "tools/yosys-slang"]
 	path = tools/yosys-slang
 	url = https://github.com/povik/yosys-slang.git
 [submodule "tools/kepler-formal"]
 	path = tools/kepler-formal
 	url = https://github.com/keplertech/kepler-formal
+[submodule "tools/yosys-research"]
+	path = tools/yosys-research
+	url = https://github.com/CODA-Team/yosys-research.git

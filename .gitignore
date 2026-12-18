@@ -33,6 +33,10 @@ flow/*.def.v
 *PORT9.dat
 *POST9.dat
 *POWV9.dat
+
+# Bundled FLUTE lookup tables required by the integrated source trees
+!tools/OpenROAD/src/stt/src/flt/etc/POST9.dat
+!tools/OpenROAD/src/stt/src/flt/etc/POWV9.dat
 # RePlAce debug dir
 plot
 
@@ -72,6 +76,11 @@ flow/private
 # core dumps
 core
 core.*
+
+# Source paths whose names also match the generic core-dump rule above
+!tools/kepler-formal/thirdparty/naja/docs/snl/classes/core.rst
+!tools/kepler-formal/thirdparty/naja/thirdparty/spdlog-1.15.3/include/spdlog/fmt/bundled/core.h
+!tools/yosys-slang/third_party/fmt/include/fmt/core.h
 
 *~
 
